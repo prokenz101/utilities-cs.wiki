@@ -1,0 +1,772 @@
+## Welcome to the Utilities wiki!
+
+This is a wiki for utilities-cs and contains every command and how to use them.
+
+After reading the wiki, if you are still confused then you can contact me on discord [here.](#Got-any-Doubts)
+
+## Notes:
+Here are just some quick notes for you to read before you start playing around and going ham with utilities.
+
+1. **Avoid** playing around with file paths and renaming files. Utilities will not work properly if file names are different. This will not matter to you if you are using the C# version.
+
+2. Bugs. If you find a bug, you are very much requested to post it on the [issues](https://github.com/prokenz101/utilities-cs/issues) page of the repository. I'll try and fix it as soon as possible, but no promises.
+
+<br />
+
+## Use:
+Type your command (In PowerToys) and then press Ctrl + F8 to trigger utilities-cs.
+
+There is no Shift + F8 thing here, but I might add that later on.
+
+<br />
+
+## Current Utilities:
+| Utility | Summary |
+|-|-|
+| [Google Search](#google-search) | Searches google. |
+| [Youtube Search](#youtube-search) | Searches youtube. |
+| [Google Images Search](#google-images-search) | Searches google images. 
+| [Translate](#translate) | Translates text via google translate. |
+| [All](#all) | Gives you every form of text that you can get in utilities-cs. |
+| [Sarcasm](#sarcasm) | Randomly switches case, lIkE ThIs |
+| [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) |
+| [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. |
+| [Emojify](#emojify) | Turns each letter into an emoji (For Discord) |
+| [Randchar](#randchar) | Generates a set number of random characters. |
+| [Binary](#binary) | Turns text into binary characters and vice versa. |
+| [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. |
+| [Base64](#base64) | Encodes and decodes text into Base64. |
+| [Base32](#base32) | Encodes and decodes text into Base32 |
+| [GZip](#gzip) | Compresses and Decompresses text into GZip. |
+| [SHA1](#shahashing) | Hashes text into SHA1 |
+| [SHA256](#shahashing) | Hashes text into SHA256 |
+| [SHA384](#shahashing) | Hashes text into SHA384 |
+| [SHA512](#shahashing) | Hashes text into SHA512 |
+| [Morse](#morse) | Turns text into morse code, and vice versa. |
+| [Autoclick](#autoclick) | An autoclicker. |
+| [Notification](#notification) | Allows you to send a Windows Toast Notification. |
+| [Reverse](#reverse) | Reverses text, like this ⇒ siht ekil |
+| [Bubble](#bubble) | Turns text into bubbletext ⇒ ⓛⓘⓚⓔ ⓣⓗⓘⓢ |
+| [DoubleStruck](#doublestruck) | Converts letters into doublestruck ⇒ 𝕙𝕖𝕝𝕝𝕠 |
+| [Cursive](#cursive) | Converts letters into cursive ⇒ 𝓱𝓮𝓵𝓵𝓸 |
+| [Creepy](#creepy) | Converts letters into "creepy" text ⇒ h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ |
+| [Flip](#flip) | Flips text. hello ⇒ ollǝɥ |
+| [Exponent](#exponent) | Turns numbers and letters into exponents. |
+| [MathItalic](#mathitalic) | Turns letters into math italic letters. xyz ⇒ 𝑥𝑦𝑧 |
+| [Remind](#remind) | A basic reminder. |
+| [Title](#title) | Turns Each First Letter Into Capital Letter. |
+| [Uppercase](#uppercase) | TURNS EVERY LETTER INTO UPPERCASE!!! |
+| [Lowercase](#lowercase) | turns every uppercase letter into lowercase... |
+| [Snakecase](#snakecase) | converts_text_into_snake_case |
+| [Camelcase](#camelcase) | convertsTextIntoCamelCase |
+| [Percentage](#percentage) | Finds `n` percentage of a number. |
+| [Divide](#divide) | Divides two numbers and returns quotient and remainder. |
+| [Cube Root](#cube-root) | Finds cube root of a number. |
+| [HCF](#hcf) | Finds HCF of numbers. |
+| [LCM](#lcm) | Finds LCM of numbers. |
+| [Fraction](#fraction) | Generates a fraction. 1/2 ⇒ ¹⁄₂ |
+| [Randnum](#randnum) | Generates a random number from two start and end points. |
+| [Factorial](#factorial)| Finds the factorial of a number. |
+| [CommaSeperator](#CommaSeperator) | Adds commas to every 3rd digit of a number. 120000 ⇒ 120,000 |
+| [Exit](#exit) | Exits utilities. |
+
+<br />
+
+## Managing Utilities Settings
+
+### All modes of the main `settings` command:
+There are many modes of the settis command, they are:
+- `modify` This allows you to modify a setting. More info on modifying settings is shown below.
+- `reset` Resets all settings back to default.
+- `list` Lists all the settings that you can change.
+- `open` Opens the settings.json file where all the settings are stored.
+- `refresh` Refreshes the program's settings when you make changes to the settings.json file. (You can also just re-open utilities-cs for the same effect.)
+
+### All settings (these are case-sensitive):
+- `disableNotifications` Prevents utilities-cs from sending any toast notifications at all. Not recommended. Default Value: **false**.
+- `disableClipboardManipulation` Prevents utilities-cs from copying any text to the clipboard, this makes commands like `cursive` completely useless. **Not at all recommended**. Default Value: **false**.
+- `copyingHotkeyDelay` This denotes how long utilities-cs waits when you press the Ctrl + F8 hotkey. It goes like: {Wait for n milliseconds} then press Ctrl + A {Wait for n milliseconds} then press Ctrl + C, setting this to a low value can make the copying so fast that it copies nothing and just errors. Default Value: **25**.
+- `autoPaste` Makes utilities-cs automatically paste anything that it copies. If you run cursive then it will instantly paste the text that is converted to cursive. This works very well with `pressEscape`. Default value: **false**.
+- `pressEscape` This denotes if utilities-cs will press the escape key when Ctrl + F8 is ran. Utilities commands were mostly designed to run in [PowerToys](https://github.com/microsoft/powertoys), so when a command was run, it would automatically close the PowerToys Run search bar. Default Value: **true**.
+- `allCommandHideNames` This denotes if the `all` command will show what command mode is being used before the text. Like instead of `Cursive: 𝓱𝓮𝓵𝓵𝓸` it will only show `𝓱𝓮𝓵𝓵𝓸`. It basically just hides the `cursive`.
+
+### Changing a setting:
+Syntax: `settings modify <setting> <value>`
+
+Example: `settings modify autoPaste true` or `settinsg modify pressEscape false`
+
+**Mutually Exclusive settings:** `autoPaste` and `disableClipboardManipulation` cannot be true at the same time, as there is nothing to automatically paste if the program cannot copy anything. You can try to make them both true, but utilities-cs should just prevent you from doing it and give you a notification should you try to.
+
+**Warning:** This feature is sort of experimental and might bug out and cause utilities-cs to stop working entirely. If you find that nothing in utilities-cs works at all, try navigating to your %appdata% folder and deleting the `utilities-cs` folder. This will reset all settings.
+
+There are no aliases for the `settings` command.
+
+<br />
+
+# How to use all of the utilities:
+
+## Google Search 
+A simple utility that searches google. Prefix is `- `.
+
+Note: There must be a space in between the `-` and the search query.
+
+Example: `- hello world` opens ["hello world"](https://www.google.com/search?q=hello+world) in google.
+
+There are no aliases for this utility.
+
+<br />
+
+## Youtube Search
+A utility which searches youtube, similar to google search. Prefix is `youtube`.
+
+Example: `youtube drinking amoung us potion at 3 am` searches [that](https://www.youtube.com/watch?v=dQw4w9WgXcQ) in youtube.
+
+Aliases: `yt`
+
+<br />
+
+## Google Images Search
+A utility which searches google images. Prefix is `images`.
+
+Example: `images landscape` opens google images with landscape in the search bar.
+
+There are no aliases for this utility.
+
+<br />
+
+## Translate
+A utility which searches google translate. Prefix is `translate`.
+
+Syntax: `translate <language> <query>`
+
+Example: `translate french Hello.` which opens [that](https://translate.google.com/?sl=en&tl=fr&text=Hello.&op=translate) in google translate.
+
+List of languages:
+```
+english, french, spanish, japanese, chinese, arabic
+```
+
+There are no aliases for this utility.
+
+<br />
+
+## All
+A utility that gives you every form of text that is possible within utilities-cs.
+
+### Syntax:
+`all <mode> <text>`
+
+### Modes:
+- everything
+- encodings
+- fancy
+
+**Example:** `all encodings hello world` will give you:
+
+```
+"Binary: 01101000 01100101 01101100 01101100 01101111 00100000 01110111 01101111 01110010 01101100 01100100
+
+Hexadecimal: 68 65 6c 6c 6f 20 77 6f 72 6c 64
+
+Base64: aGVsbG8gd29ybGQ=
+
+Base32: NBSWY3DPEB3W64TMMQ
+
+GZip: CwAAAB+LCAAAAAAAAArKSM3JyVcozy/KSQEAAAD//wMAhRFKDQsAAAA=
+
+SHA1: 2aae6c35c94fcfb415dbe95f408b9ce91ee846ed
+
+SHA256: b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
+
+SHA384: fdbd8e75a67f29f701a4e040385e2e23986303ea10239211af907fcbb83578b3e417cb71ce646efd0819dd8c088de1bd
+
+SHA512: 309ecc489c12d6eb4cc40f50c902f2b4d0ed77ee511a7c7a9bcd3ca86d4cd86f989dd35bc5ff499670da34255b45b0cfd830e81f605dcf7dc5542e93ae9cd76f"
+```
+
+**Example 2:** `all fancy hello world` will give you:
+
+```
+"Spacer: h e l l o   w o r l d
+
+UpperCase: HELLO WORLD
+
+LowerCase: hello world
+
+Cursive: 𝓱𝓮𝓵𝓵𝓸 𝔀𝓸𝓻𝓵𝓭
+
+BubbleText: ⓗⓔⓛⓛⓞ ⓦⓞⓡⓛⓓ
+
+DoubleStruck: 𝕙𝕖𝕝𝕝𝕠 𝕨𝕠𝕣𝕝𝕕
+
+Creepy: h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ w̸͉͂̈́̅̌̊o̵̧̜̖͈̲͔͂͋́͝r̶͍̎l̸͔̠̝̪̯͇͐̓͆d̸͉͛̈́̊̍͘
+
+Reversed: dlrow olleh
+
+Exponentiated: ʰᵉˡˡᵒ ʷᵒʳˡᵈ
+
+Flipped: plɹoʍ ollǝɥ
+
+TitleCase: Hello World
+
+Morse: .... . .-.. .-.. --- / .-- --- .-. .-.. -.. 
+
+MathItalic: ℎ𝑒𝑙𝑙𝑜 𝑤𝑜𝑟𝑙𝑑"
+```
+
+There are no aliases for this utility.
+
+<br />
+
+## Spacer
+A utility that spaces out your text.
+
+Example: `spacer hello world` returns "h e l l o   w o r l d".
+
+There are no aliases for this utility.
+
+## Sarcasm
+Utility which alternates your text from uppercase to lowercase.
+
+Example: `sarcasm hello world!` returns "hElLo wOrLd!"
+
+There are no aliases for this utility.
+
+<br />
+
+## Spoilerspam
+Utility which adds || before and after a letter to turn it into a spoiler turning each individual letter into its own spoiler.
+
+This is mostly used in discord to "troll" or annoy your friends.
+
+Example: `spoilerspam hello world` returns "||h||||e||||l||||l||||o|||| ||||w||||o||||r||||l||||d||".
+
+Or this image:
+
+<img src="https://github.com/prokenz101/utilities-cs/blob/main/media/spoilerspamexample.png"/>
+
+In this image, we can see that each induvidual letter is its own spoiler.
+
+There are no aliases for this utility.
+
+<br />
+
+## Copypaste
+A utility used to set your clipboard to characters that are more annoying to get.
+
+Example: `cp divide` (the divison symbol) copies ÷ to your clipboard.
+
+Copypaste is most useful for getting french letters without a french keyboard.
+
+List of all strings in copypaste: (I'm too lazy to type it all out so you can just have the dictionary.)
+```
+{ "aigu e", "é" },
+{ "aigu E", "É" },
+{ "grave a", "à" },
+{ "grave e", "è" },
+{ "grave u", "ù" },
+{ "grave A", "À" },
+{ "grave E", "È" },
+{ "grave U", "Ù" },
+{ "chapeau a", "â" },
+{ "chapeau e", "ê" },
+{ "chapeau i", "î" },
+{ "chapeau o", "ô" },
+{ "chapeau u", "û" },
+{ "chapeau A", "Â" },
+{ "chapeau E", "Ê" },
+{ "chapeau I", "Î" },
+{ "chapeau O", "Ô" },
+{ "chapeau U", "Û" },
+{ "trema e", "ë" },
+{ "trema i", "ï" },
+{ "trema u", "ü" },
+{ "bullet", "•" },
+{ "trema E", "Ë" },
+{ "trema I", "Ï" },
+{ "trema U", "Ü" },
+{ "cedille c", "ç" },
+{ "cedille C", "Ç" },
+{ "3164", "ㅤ" },
+{ "hangul filler", "ㅤ" },
+{ "divison", "÷" },
+{ "divide", "÷" },
+{ "multi", "×" },
+{ "!=", "≠" },
+{ "congruence", "≅" },
+{ "greater than or equal to", "≥" },
+{ ">=", "≥" },
+{ "lesser than or equal to", "≤" },
+{ "<=", "≤" },
+{ "shrug", @"¯\_(ツ)_/¯" },
+{ "trademark", "™️" },
+{ "tm", "™️" },
+{ "registered", "®" },
+{ "rtm", "®" },
+{ "copyright", "©️" },
+{ "music", "♩♪♫♬" },
+{ "therefore", "∴" },
+{ "<==", "⇐" },
+{ "==>", "⇒" },
+{ "<-", "⭠" },
+{ "->", "⭢" },
+{ "<<-", "↞" },
+{ "->>", "↠" },
+{ "int16maxvalue", 32767 },
+{ "int32maxvalue", 2147483647 },
+{ "int64maxvalue", 9223372036854775807 }
+```
+
+Aliases: `cp`
+
+<br />
+
+## Emojify
+A utility which converts all your text into emojis on discord.
+
+Example: `emojify hello world!` returns 
+```
+:regional_indicator_h: :regional_indicator_e: :regional_indicator_l: :regional_indicator_l: :regional_indicator_o: :black_large_square: :regional_indicator_w: :regional_indicator_o: :regional_indicator_r: :regional_indicator_l: :regional_indicator_d: :exclamation:
+```
+
+Or this image:
+
+<img src="https://github.com/prokenz101/utilities-cs/blob/main/media/emojifyexample.png"/>
+
+Copypasting that into discord will show all the letters as their own emoji.
+
+There are no aliases for this utility.
+
+<br />
+
+## Randchar
+A utility that generates a set amount of random characters.
+
+Example: `randchar 15` will generate 15 random characters. Like: QIDsmpmIpQSVvgG
+
+There are no aliases for this utility.
+
+<br />
+
+## Binary
+A utility that converts text into binary and vice versa.
+
+This utility detects if the text is binary or not and then changes it accordingly.
+
+Example: `binary 1101000 1100101 1101100 1101100 1101111 00100000 1110111 1101111 1110010 1101100 1100100` returns "hello world".
+
+Example 2: `binary hello world` returns "1101000 1100101 1101100 1101100 1101111 00100000 1110111 1101111 1110010 1101100 1100100".
+
+There are no aliases for this utility.
+
+<br />
+
+## Hexadecimal
+A utility that converts text into hexadecimal and vice versa.
+
+This utility detects if all text is 2 letters, starts with a number and ends with a letter from `a` to `f`. If all conditions listed are met, then the utility will convert the hexadecimal into regular text. And if not, then you will get hexadecimal.
+
+Example: `hexadecimal hello world` returns "68 65 6c 6c 6f 20 77 6f 72 6c 64".
+
+Example 2: `hexadecimal 68 65 6c 6c 6f 20 77 6f 72 6c 64` returns "hello world".
+
+Aliases: `hex`
+
+<br />
+
+## Base64
+A utility that encodes text into Base64, and also decodes Base64 into regular ASCII text.
+
+This utility will detect if the text is Base64 by itself. It does not need to be told if the text that is given is Base64.
+
+Example: `base64 hello world` will return "aGVsbG8gd29ybGQ=", 
+
+Example 2: `base64 VGhpcyBpcyBqdXN0IGFuIGV4YW1wbGU=` will return "This is just an example.".
+
+There are no aliases for this command.
+
+<br />
+
+## Base32
+A utility that encodes text into Base32, and also decodes Base32 into regular ASCII text.
+
+This utility cannot detect if the text given is Base32 by itself. So it will have to be provided with what it is supposed to do.
+
+### Modes:
+- `to` Encodes ASCII text to Base32.
+- `from` Decodes Base32 into ASCII text.
+
+Syntax: `base32 <mode> <text/base32>
+
+Example 1: `base32 to hello world` returns "NBSWY3DPEB3W64TMMQ"
+
+Example 2: `base32 from KRUGS4ZANFZSA2TVON2CAYLOEBSXQYLNOBWGKLQ` returns "This is just an example."
+
+There are no aliases for this utility.
+
+<br />
+
+## GZip
+This utility compresses and decompresses text into GZip and from GZip.
+
+This utility cannot detect if the text given is already GZip. So it will have to be provided with what it is supposed to do.
+
+### Modes:
+- `to` Compresses text to GZip.
+- `from` Decompresses text from GZip.
+
+Example: `gzip to hello world` returns "CwAAAB+LCAAAAAAAAArKSM3JyVcozy/KSQEAAAD//wMAhRFKDQsAAAA=".
+
+Example 2: `gzip from CwAAAB+LCAAAAAAAAArKSM3JyVcozy/KSQEAAAD//wMAhRFKDQsAAAA=` returns "hello world".
+
+There are no aliases for this utility.
+
+<br />
+
+## SHAHashing
+This utility hashes text into the various SHA forms.
+
+### Modes:
+- SHA1
+- SHA256
+- SHA384
+- SHA512
+
+Example: `sha256 hello world` returns "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9".
+
+Example 2: `sha384 hello world` returns "fdbd8e75a67f29f701a4e040385e2e23986303ea10239211af907fcbb83578b3e417cb71ce646efd0819dd8c088de1bd".
+
+There are no aliases other than the main modes for this utility.
+
+<br />
+
+## Morse
+This utility converts text into morse code and morse code back to text.
+
+Example: `morse hello world` returns ".... . .-.. .-.. --- / .-- --- .-. .-.. -..".
+
+Running `morse .... . .-.. .-.. --- / .-- --- .-. .-.. -.. ` will give you "hello world" back. 
+
+There are no aliases for this utility.
+
+<br />
+
+## Autoclick
+An interesting utility.
+
+This utility uses the mouse and clicks at a set interval, for a set amount of times.
+
+If you want to stop the autoclicker, press Ctrl + F7.
+
+Syntax: `autoclick {interval in milliseconds} {mouse button: left or right} {count}`
+
+Example: `autoclick 2500 left 50` left clicks every 2.5 seconds 50 times.
+
+Note: If you do not want an interval, then leave that blank, and if you do not have a set count and want to click forever, then leave that blank as well. For example, if you want the fastest possible autoclicker clicking forever, you can type `autoclick left`.
+
+There are no aliases for this utility.
+
+<br />
+
+## Notification
+A utility that allows you to send your own Windows Toast Notification.
+
+Syntax: `"<title>" "<subtitle>" <duration>`
+
+Example: `notification "hello world" "this is a test notification" 5`
+
+If you send a notification that is longer than ~8 seconds, then it will not stay on screen for 8 seconds, but instead will go to the action center, where it will be removed after the amount of time you set, or you can get rid of it yourself.
+
+Aliases: `notify`, `notif`
+
+<br />
+
+## Reverse
+Another simple utility which reverses text.
+
+Example: `reverse hello world` returns "dlrow olleh".
+
+There are no aliases for this utility.
+
+<br />
+
+## Bubble
+Another simple utility which turns all letters and numbers into bubbles.
+
+Example: `bubble hello world 12345` returns ⓗⓔⓛⓛⓞ ⓦⓞⓡⓛⓓ ①②③④⑤.
+
+There are no aliases for this utility.
+
+<br />
+
+## Doublestruck
+A utility similar to bubbletext. This utility turns all letters into their doublestruck form.
+
+Example: `doublestruck hello world!` returns 𝕙𝕖𝕝𝕝𝕠 𝕨𝕠𝕣𝕝𝕕!
+
+Aliases: `dbs`
+
+<br />
+
+## Cursive
+Another utility similar to bubbletext and doublestruck. This one turns all letters into cursive letters.
+
+Example: `cursive hello world!` returns 𝓱𝓮𝓵𝓵𝓸 𝔀𝓸𝓻𝓵𝓭!
+
+There are no aliases for this utility.
+
+<br />
+
+## Creepy
+Another utility similar to cursive, doublestruck etc. This one turns all letters into creepy letters..?
+
+Example: `creepy hello world!` returns h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ w̸͉͂̈́̅̌̊o̵̧̜̖͈̲͔͂͋́͝r̶͍̎l̸͔̠̝̪̯͇͐̓͆d̸͉͛̈́̊̍͘!
+
+There are no aliases for this utility.
+
+<br />
+
+## Flip
+~~Does a flip~~
+
+This utility flips letters. There's not much more to it than that.
+
+Example: `flip do a flip!` returns !dᴉlɟ ɐ op. (It also reverses the text.)
+
+There are no aliases for this utility.
+
+<br />
+
+## Exponent
+A utility that converts text into its superscript form.
+
+Mostly used for exponents in math, like x². It is the same thing as x^2, but looks fancier.
+
+Syntax: `exponent {text or numbers}`
+
+Example: `exponent hello world 12345` returns ʰᵉˡˡᵒ ʷᵒʳˡᵈ ¹²³⁴⁵.
+
+Aliases: `ep`
+
+<br />
+
+## MathItalic
+A utility that converts text into its math italic form.
+
+Example: `mathitalic x + y = z` returns 𝑥 + 𝑦 = 𝑧.
+
+Aliases: `mai`
+
+<br />
+
+## Remind
+A utility that sends a reminder in the form of a notification.
+
+Units:
+```
+"s" = second
+"m" = minute
+"h" = hour
+```
+
+Syntax: `remind {time} {text}`
+
+Example: `remind 15s hello world` gives me a notification in 15 seconds.
+
+Note: If you do not specify text, the utility will still work; instead telling you that the time is up.
+
+There are no aliases for this utility.
+
+<br />
+
+## Title
+A very simple utility that turns the first letter of text to uppercase.
+
+Example: `title hello how are you doing` returns "Hello How Are You Doing"
+
+There are no aliases for this utility.
+
+<br />
+
+## Uppercase
+An extremely simple utility that turns all lowercase text into uppercase.
+
+Example: `uppercase hello world` returns "HELLO WORLD".
+
+Aliases: `upper`
+
+<br />
+
+## Lowercase
+Another extremely simple utility that converts all uppercase text into lowercase.
+
+Example: `lowercase HELLO WORLD` returns "hello world".
+
+Aliases: `lower`
+
+## Snakecase
+A utility that converts tesxt into snakecase.
+
+Example: `snakecase hello world` returns "hello_world".
+
+There are no aliases for this utility.
+
+<br />
+
+## Camelcase
+A utility that converts text to camelcase.
+
+Example: `camelcase hello world` returns "helloWorld".
+
+There are no aliases for this utility.
+
+<br />
+
+## Format
+A utility that formats text inside curly braces to utilities.
+
+This one is a bit difficult to explain so I'll just use an example.
+
+Example: `format {cursive hello} {doublestruck world}`
+
+We can see in the example that two seperate commands are given in the same sentence, so utilities formats the sentence and turns it into "𝓱𝓮𝓵𝓵𝓸 𝕨𝕠𝕣𝕝𝕕".
+
+Format only reads commands that are inside curly braces, if you put something inside curly braces that IS NOT a utilities command, then the program will error.
+
+This is especially useful when typing out mathematical expressions with several exponents. Like
+```bash
+format x{ep 2} + y{ep 3} {cp divide} z{ep 4}
+```
+will turn into: x² + y³ ÷ z⁴.
+
+This utility takes a bit longer to run that the others, due to it having to run several other functions and overall just do a lot of things, so you will have to be patient while running it.
+
+There are no aliases for this utility.
+
+<br />
+
+## Percentage
+A utility that finds the `n` percent of another number.
+
+Syntax: `percentage <n>% of <num>`
+
+Example: `percentage 23% of 400` returns 92.
+
+The % after the first number and the `of` are required. Without them, the function will not run.
+
+Aliases: `percent`, `%`
+
+Example with alias: `% 50% of 971` returns 485.5
+
+<br />
+
+## Divide
+A utility that divides two numbers, but instead of returning a decimal number, it will return the quotient as well as the remainder.
+
+Example: `divide 12 7` will return "Answer: 1 and Remainder: 5".
+
+Example 2: `divide 15 5` will return "Answer: 3".
+
+There are no aliases for this utility.
+
+<br />
+
+## Cube Root
+A utility which finds the cube root of a number, sends the answer as a notification and copies it to your clipboard.
+
+Example: `cuberoot 729` returns 9.0
+
+Aliases: `cbrt`
+
+<br />
+
+## HCF
+A utility that finds the HCF of any amount of numbers.
+
+**Note:** Numbers must be seperated with spaces, and no commas.
+
+Example: `hcf 12 48 96` returns the HCF of those numbers, which is 12.
+
+Aliases: `gcd`
+
+<br />
+
+## LCM
+A utility that finds the LCM of any amount of numbers.
+
+Similar to HCF, numbers must be seperated with spaces, and no commas.
+
+Example: `lcm 12 128 256` returns the LCM of those numbers, which is 768.
+
+There are no aliases for this utility.
+
+<br />
+
+## Fraction
+A more complex utility which generates a fraction from a regular divison problem.
+
+Example: `fraction pog1/2` returns ᵖᵒᵍ¹⁄₂
+
+This command does work with letters; however, some letters are not there in subscript form, so you will be greeted by an error if you use them. For example: doing `fraction 1/b` will give you an error, because the letter b is not available in subscript form.
+
+List of letters that are not available in subscript:
+```
+b, c, d, f, g, w, y and z
+```
+
+Aliases: `fc`
+
+<br />
+
+## Randnum
+A utility that generates a random number, similar to the [random number generator](https://www.google.com/search?q=random+number+generator) that you find on google.
+
+Syntax: `randnum <first number>, <second number>`
+
+Example: `randnum 1, 5` generates a random number from 1 to 5.
+
+**Note:** A comma is necessary for seperating the two numbers.
+
+Aliases: `randint`
+
+<br />
+
+## Factorial
+A utility that finds the factorial of a number. If you don't know what a factorial is, then read [this](https://en.wikipedia.org/wiki/Factorial).
+
+Syntax: `factorial <number>`
+
+Example: `factorial 15` returns 1307674368000.
+
+This utility makes use of the `factorial()` function in the `math` module.
+
+There are no aliases for this utility.
+
+<br />
+
+## CommaSeperator
+A utility that adds commas to a number. This follows the international system of numbers where commas are placed every 3 numbers.
+
+Example: `commaseperator 123456789` returns 123,456,789.
+
+Aliases: `cms`
+
+<br />
+
+## Exit
+Exits utilities.
+
+This will not give any sort of notification when it exits, it will just leave.
+
+Example: `exit` will close utilities.
+
+There are no aliases for this utility.
+
+<br />
+
+## Got any Doubts?
+Feel free to contact me on discord.
+
+```
+101#9729
+```
+And also if there were any typos, please DM me on discord.
