@@ -35,13 +35,15 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Randchar](#randchar) | Generates a set number of random characters. |
 | [Binary](#binary) | Turns text into binary characters and vice versa. |
 | [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. |
+| [ASCII](#ascii) | Turns text into its corresponding ASCII number. |
 | [Base64](#base64) | Encodes and decodes text into Base64. |
-| [Base32](#base32) | Encodes and decodes text into Base32 |
+| [Base32](#base32) | Encodes and decodes text into Base32. |
+| [Base85](#base85) | Compresses and Decompresses text into Base85. |
 | [GZip](#gzip) | Compresses and Decompresses text into GZip. |
-| [SHA1](#shahashing) | Hashes text into SHA1 |
-| [SHA256](#shahashing) | Hashes text into SHA256 |
-| [SHA384](#shahashing) | Hashes text into SHA384 |
-| [SHA512](#shahashing) | Hashes text into SHA512 |
+| [SHA1](#shahashing) | Hashes text into SHA1. |
+| [SHA256](#shahashing) | Hashes text into SHA256. |
+| [SHA384](#shahashing) | Hashes text into SHA384. |
+| [SHA512](#shahashing) | Hashes text into SHA512. |
 | [Morse](#morse) | Turns text into morse code, and vice versa. |
 | [Autoclick](#autoclick) | An autoclicker. |
 | [Notification](#notification) | Allows you to send a Windows Toast Notification. |
@@ -50,6 +52,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [DoubleStruck](#doublestruck) | Converts letters into doublestruck ⇒ 𝕙𝕖𝕝𝕝𝕠 |
 | [Cursive](#cursive) | Converts letters into cursive ⇒ 𝓱𝓮𝓵𝓵𝓸 |
 | [Creepy](#creepy) | Converts letters into "creepy" text ⇒ h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ |
+| [WingDings](#wingdings) | Converts letters into WingDings. "hello world" ⇒ "♒︎♏︎●︎●︎□︎ ⬥︎□︎❒︎●︎♎︎" |
 | [Flip](#flip) | Flips text. hello ⇒ ollǝɥ |
 | [Exponent](#exponent) | Turns numbers and letters into exponents. |
 | [MathItalic](#mathitalic) | Turns letters into math italic letters. xyz ⇒ 𝑥𝑦𝑧 |
@@ -60,6 +63,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Snakecase](#snakecase) | converts_text_into_snake_case |
 | [Camelcase](#camelcase) | convertsTextIntoCamelCase |
 | [Percentage](#percentage) | Finds `n` percentage of a number. |
+| [Average](#average) | Finds the average of n amount of numbers. |
 | [Divide](#divide) | Divides two numbers and returns quotient and remainder. |
 | [Cube Root](#cube-root) | Finds cube root of a number. |
 | [HCF](#hcf) | Finds HCF of numbers. |
@@ -68,6 +72,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Randnum](#randnum) | Generates a random number from two start and end points. |
 | [Factorial](#factorial)| Finds the factorial of a number. |
 | [CommaSeperator](#CommaSeperator) | Adds commas to every 3rd digit of a number. 120000 ⇒ 120,000 |
+| [Pi](#pi) | Returns a specific number of digits of pi. |
 | [Exit](#exit) | Exits utilities. |
 
 <br />
@@ -338,6 +343,15 @@ There are no aliases for this utility.
 
 <br />
 
+## Leet
+A utility that converts all text into leet/1337.
+
+Example: `leet hello world` returns "H3LL0 W0RLD".
+
+Aliases: `numberise`, `numberize`
+
+<br />
+
 ## Randchar
 A utility that generates a set amount of random characters.
 
@@ -373,6 +387,19 @@ Aliases: `hex`
 
 <br />
 
+## ASCII
+A utility that converts text into its respective ASCII value, and back.
+
+This utility will detect if the text given is already in just ASCII values, if it is, then it will convert it back to regular text, else it will convert it to ASCII.
+
+Example: `ascii hello world` returns "104 101 108 108 111 32 119 111 114 108 100".
+
+Example 2: `ascii 116 104 105 115 32 105 115 32 97 110 32 101 120 97 109 112 108 101` returns "this is an example".
+
+There are no aliases for this utility.
+
+<br />
+
 ## Base64
 A utility that encodes text into Base64, and also decodes Base64 into regular ASCII text.
 
@@ -400,6 +427,25 @@ Syntax: `base32 <mode> <text/base32>
 Example 1: `base32 to hello world` returns "NBSWY3DPEB3W64TMMQ"
 
 Example 2: `base32 from KRUGS4ZANFZSA2TVON2CAYLOEBSXQYLNOBWGKLQ` returns "This is just an example."
+
+There are no aliases for this utility.
+
+<br />
+
+## Base85
+A utility that compresses text into Base85, and also decodes Base85 into regular ASCII text.
+
+This utility cannot detect if the text given is Base85 by itself; it will have to be provided with what it is supposed to do.
+
+### Modes:
+- `to` Compresses ASCII text to Base85.
+- `from` Decompresses Base85 into ASCII text.
+
+Syntax: `base85 <mode> <text/base85>
+
+Example 1: `base85 to hello world` returns "BOu!rD]j7BEbo7".
+
+Example 2: `base85 from <+oue+DGm>C3=T>+CT.1AU%X#E,9)<` returns "This is just an example."
 
 There are no aliases for this utility.
 
@@ -525,6 +571,15 @@ There are no aliases for this utility.
 
 <br />
 
+## WingDings
+A utility that converts text into wingdings.
+
+Example: `wingdings hello world` returns "♒︎♏︎●︎●︎□︎ ⬥︎□︎❒︎●︎♎︎".
+
+Aliases: `wd`
+
+<br />
+
 ## Flip
 ~~Does a flip~~
 
@@ -532,7 +587,7 @@ This utility flips letters. There's not much more to it than that.
 
 Example: `flip do a flip!` returns !dᴉlɟ ɐ op. (It also reverses the text.)
 
-There are no aliases for this utility.
+Aliases: `flipped`, `upside-down`
 
 <br />
 
@@ -645,17 +700,40 @@ There are no aliases for this utility.
 <br />
 
 ## Percentage
-A utility that finds the `n` percent of another number.
+A utility that handles percentages.
 
-Syntax: `percentage <n>% of <num>`
+There are two different modes for this utility.
+
+### Modes:
+- It can find the number x from n percent of another number. Example 5% of 15 = 0.75
+- It can find how much percent one number is to another. Example 12 is **80%** of 15.
+
+Syntax for mode 1: `percentage <n>% of <num>`
 
 Example: `percentage 23% of 400` returns 92.
 
 The % after the first number and the `of` are required. Without them, the function will not run.
 
+Syntax for mode 2: `percentage get <num1> and <num2>`
+
+Example: `percentage get 12 and 51` returns 23.529411
+
+Yes, the `and` is required. Without it, the function will not run.
+
 Aliases: `percent`, `%`
 
 Example with alias: `% 50% of 971` returns 485.5
+
+<br />
+
+## Average
+This utility finds the percentage of a list of numbers.
+
+Example: `average <num1>, <num2>, <num3>, <num4>...` (Can go on infinitely.)
+
+The comma seperating the numbers is not required, but a space between each number is definitely required.
+
+Aliases: `avg`
 
 <br />
 
@@ -749,6 +827,15 @@ A utility that adds commas to a number. This follows the international system of
 Example: `commaseperator 123456789` returns 123,456,789.
 
 Aliases: `cms`
+
+<br />
+
+## Pi
+A utility that returns a specific number of digits of pi.
+
+Example: `pi 3` returns "3.141".
+
+There are no aliases for this utility.
 
 <br />
 
