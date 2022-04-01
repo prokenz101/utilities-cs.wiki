@@ -7,7 +7,7 @@ After reading the wiki, if you are still confused then you can contact me on dis
 ## Notes:
 Here are just some quick notes for you to read before you start playing around and going ham with utilities.
 
-1. **Avoid** playing around with file paths and renaming files. Utilities will not work properly if file names are different. This will not matter to you if you are using the C# version.
+1. **Avoid** playing around with file paths and renaming files. Utilities will not work properly if file names are different.
 
 2. Bugs. If you find a bug, you are very much requested to post it on the [issues](https://github.com/prokenz101/utilities-cs/issues) page of the repository. I'll try and fix it as soon as possible, but no promises.
 
