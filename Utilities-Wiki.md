@@ -30,6 +30,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [All](#all) | Gives you every form of text that you can get in utilities-cs. |
 | [Sarcasm](#sarcasm) | Randomly switches case, lIkE ThIs |
 | [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) |
+| [Shuffle](#shuffle) | Randomly shuffles the letters of a string. |
 | [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. |
 | [Emojify](#emojify) | Turns each letter into an emoji (For Discord) |
 | [Randchar](#randchar) | Generates a set number of random characters. |
@@ -48,11 +49,14 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Autoclick](#autoclick) | An autoclicker. |
 | [Notification](#notification) | Allows you to send a Windows Toast Notification. |
 | [Reverse](#reverse) | Reverses text, like this ⇒ siht ekil |
+| [Length](#length) |  Returns the length of a string. |
+| [CharacterDistribution](#characterdistribution) | Returns the distribution of characters in a string. |
 | [Bubble](#bubble) | Turns text into bubbletext ⇒ ⓛⓘⓚⓔ ⓣⓗⓘⓢ |
 | [DoubleStruck](#doublestruck) | Converts letters into doublestruck ⇒ 𝕙𝕖𝕝𝕝𝕠 |
 | [Cursive](#cursive) | Converts letters into cursive ⇒ 𝓱𝓮𝓵𝓵𝓸 |
 | [Creepy](#creepy) | Converts letters into "creepy" text ⇒ h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ |
 | [WingDings](#wingdings) | Converts letters into WingDings. "hello world" ⇒ "♒︎♏︎●︎●︎□︎ ⬥︎□︎❒︎●︎♎︎" |
+| [Piglatin](#piglatin) | Converts words into Piglatin. "hello" ⇒ "ellohay" |
 | [Flip](#flip) | Flips text. hello ⇒ ollǝɥ |
 | [Exponent](#exponent) | Turns numbers and letters into exponents. |
 | [MathItalic](#mathitalic) | Turns letters into math italic letters. xyz ⇒ 𝑥𝑦𝑧 |
@@ -73,6 +77,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Factorial](#factorial)| Finds the factorial of a number. |
 | [CommaSeperator](#CommaSeperator) | Adds commas to every 3rd digit of a number. 120000 ⇒ 120,000 |
 | [Pi](#pi) | Returns a specific number of digits of pi. |
+| [Lorem](#lorem) | Returns a specfic number of Lorem Ipsum words. |
 | [Exit](#exit) | Exits utilities. |
 
 <br />
@@ -80,7 +85,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 ## Managing Utilities Settings
 
 ### All modes of the main `settings` command:
-There are many modes of the settis command, they are:
+There are many modes of the settings command, they are:
 - `modify` This allows you to modify a setting. More info on modifying settings is shown below.
 - `reset` Resets all settings back to default.
 - `list` Lists all the settings that you can change.
@@ -108,21 +113,32 @@ There are no aliases for the `settings` command.
 
 <br />
 
+## Forcing a command
+This paragraph shows you how you Force a command. This is hard to explain in words so I'll use an example.
+
+If I "force" the `cursive` command like `force cursive`, then whenever I run utilities-cs, I need not type the command name.
+
+So I can just do `hello world` and run it and it will return "hello world" in cursive, because cursive was "forced".
+
+Forcing commands only works for FormattableCommands (commands that copy something to the clipboard), so you cannot run `force autoclick`.
+
+Forcing commands only works for the specific runtime, so if you close utilities-cs and re-open it, it will forget what you forced.
+
+To Un-force a command, run `unforce` or `un-force` (alias).
+
 # How to use all of the utilities:
 
 ## Google Search 
-A simple utility that searches google. Prefix is `- `.
+A simple utility that searches google.
 
-Note: There must be a space in between the `-` and the search query.
-
-Example: `- hello world` opens ["hello world"](https://www.google.com/search?q=hello+world) in google.
+Example: `gs hello world` opens ["hello world"](https://www.google.com/search?q=hello+world) in google.
 
 There are no aliases for this utility.
 
 <br />
 
 ## Youtube Search
-A utility which searches youtube, similar to google search. Prefix is `youtube`.
+A utility which searches youtube, similar to google search.
 
 Example: `youtube drinking amoung us potion at 3 am` searches [that](https://www.youtube.com/watch?v=dQw4w9WgXcQ) in youtube.
 
@@ -131,7 +147,7 @@ Aliases: `yt`
 <br />
 
 ## Google Images Search
-A utility which searches google images. Prefix is `images`.
+A utility which searches google images.
 
 Example: `images landscape` opens google images with landscape in the search bar.
 
@@ -250,6 +266,15 @@ Or this image:
 <img src="https://github.com/prokenz101/utilities-cs/blob/main/media/spoilerspamexample.png"/>
 
 In this image, we can see that each induvidual letter is its own spoiler.
+
+There are no aliases for this utility.
+
+<br />
+
+## Shuffle
+A utility that randomly shuffles the letters of a string.
+
+Example: `shuffle hello world` CAN return "lwhrde ollo" (but is completely random).
 
 There are no aliases for this utility.
 
@@ -513,6 +538,25 @@ There are no aliases for this utility.
 
 <br />
 
+## Send
+A utility that sends specific text to your keyboard at high speed.
+
+Example: `send hello world` types "hello world" to your keyboard.
+
+Special words:
+```
+"next": media next track,
+"skip": media next track,
+"prev": media prev track,
+"previous": media prev track,
+"play": media play/pause,
+"pause": media play/pause,
+```
+
+There are no aliases for this utility.
+
+<br />
+
 ## Notification
 A utility that allows you to send your own Windows Toast Notification.
 
@@ -532,6 +576,42 @@ Another simple utility which reverses text.
 Example: `reverse hello world` returns "dlrow olleh".
 
 There are no aliases for this utility.
+
+<br />
+
+## Length
+A utility that returns the length of text.
+
+Example: `length this is an example` returns a notification with the words:
+
+```
+Character count: 18
+Word count: 4
+```
+
+Aliases: `len`.
+
+<br />
+
+## CharacterDistribution
+A utility that returns the character distribution of text.
+
+Example: `characterdistribution hello world` returns a string:
+
+```
+ : 1
+d: 1
+e: 1
+h: 1
+l: 3
+o: 2
+r: 1
+w: 1
+```
+
+(The " : 1" is for spaces)
+
+Aliases: `chardistr`, `chardistribution`, `characterdistr`
 
 <br />
 
@@ -577,6 +657,15 @@ A utility that converts text into wingdings.
 Example: `wingdings hello world` returns "♒︎♏︎●︎●︎□︎ ⬥︎□︎❒︎●︎♎︎".
 
 Aliases: `wd`
+
+<br />
+
+## Piglatin
+Converts words into Piglatin.
+
+Example: `piglatin hello world` returns "ellohay orldway".
+
+There are no aliases for this utility.
 
 <br />
 
@@ -831,13 +920,20 @@ Aliases: `cms`
 <br />
 
 ## Pi
-A utility that returns a specific number of digits of pi.
+A utility that returns a specific number of digits of pi. (Max 10,000 Digits)
 
 Example: `pi 3` returns "3.141".
 
 There are no aliases for this utility.
 
 <br />
+
+## Lorem
+A utility that returns a specific number of Lorem Ipsum words. (Max 10,000 words)
+
+Example: `lorem 10` returns "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse quis".
+
+Aliases: `loremipsum`.
 
 ## Exit
 Exits utilities.
