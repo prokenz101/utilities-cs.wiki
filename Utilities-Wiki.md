@@ -28,16 +28,19 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Google Images Search](#google-images-search) | Searches google images. 
 | [Translate](#translate) | Translates text via google translate. |
 | [All](#all) | Gives you every form of text that you can get in utilities-cs. |
+| [Get-Alias](#get-alias) | Gets all aliases of a commamnd. |
 | [Sarcasm](#sarcasm) | Randomly switches case, lIkE ThIs |
 | [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) |
 | [Shuffle](#shuffle) | Randomly shuffles the letters of a string. |
 | [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. |
 | [Emojify](#emojify) | Turns each letter into an emoji (For Discord) |
 | [Randchar](#randchar) | Generates a set number of random characters. |
+| [UrlEncode](#urlencode) | Encodes text to be used in URL. |
 | [Binary](#binary) | Turns text into binary characters and vice versa. |
 | [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. |
 | [ASCII](#ascii) | Turns text into its corresponding ASCII number. |
 | [Base64](#base64) | Encodes and decodes text into Base64. |
+| [IsBase64](#isbase64) | Checks if a string is Base64 encoded. |
 | [Base32](#base32) | Encodes and decodes text into Base32. |
 | [Base85](#base85) | Compresses and Decompresses text into Base85. |
 | [GZip](#gzip) | Compresses and Decompresses text into GZip. |
@@ -51,6 +54,8 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Reverse](#reverse) | Reverses text, like this ⇒ siht ekil |
 | [Length](#length) |  Returns the length of a string. |
 | [CharacterDistribution](#characterdistribution) | Returns the distribution of characters in a string. |
+| [Factors](#factors) | Gets the factors of a number like 10 = 1, 2, 5 |
+| [PrimeFactors](#primefactors) | Gets the prime factors of a number like 10 = 2, 5 |
 | [Bubble](#bubble) | Turns text into bubbletext ⇒ ⓛⓘⓚⓔ ⓣⓗⓘⓢ |
 | [DoubleStruck](#doublestruck) | Converts letters into doublestruck ⇒ 𝕙𝕖𝕝𝕝𝕠 |
 | [Cursive](#cursive) | Converts letters into cursive ⇒ 𝓱𝓮𝓵𝓵𝓸 |
@@ -79,6 +84,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Pi](#pi) | Returns a specific number of digits of pi. |
 | [Lorem](#lorem) | Returns a specfic number of Lorem Ipsum words. |
 | [Exit](#exit) | Exits utilities. |
+| [Help](#help) | Opens up this page, on a specific command if specified. |
 
 <br />
 
@@ -91,6 +97,8 @@ There are many modes of the settings command, they are:
 - `list` Lists all the settings that you can change.
 - `open` Opens the settings.json file where all the settings are stored.
 - `refresh` Refreshes the program's settings when you make changes to the settings.json file. (You can also just re-open utilities-cs for the same effect.)
+
+You can right click the utilities-cs in your system tray to open the settings.json file
 
 ### All settings (these are case-sensitive):
 - `disableNotifications` Prevents utilities-cs from sending any toast notifications at all. Not recommended. Default Value: **false**.
@@ -189,19 +197,7 @@ A utility that gives you every form of text that is possible within utilities-cs
 
 Hexadecimal: 68 65 6c 6c 6f 20 77 6f 72 6c 64
 
-Base64: aGVsbG8gd29ybGQ=
-
-Base32: NBSWY3DPEB3W64TMMQ
-
-GZip: CwAAAB+LCAAAAAAAAArKSM3JyVcozy/KSQEAAAD//wMAhRFKDQsAAAA=
-
-SHA1: 2aae6c35c94fcfb415dbe95f408b9ce91ee846ed
-
-SHA256: b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
-
-SHA384: fdbd8e75a67f29f701a4e040385e2e23986303ea10239211af907fcbb83578b3e417cb71ce646efd0819dd8c088de1bd
-
-SHA512: 309ecc489c12d6eb4cc40f50c902f2b4d0ed77ee511a7c7a9bcd3ca86d4cd86f989dd35bc5ff499670da34255b45b0cfd830e81f605dcf7dc5542e93ae9cd76f"
+(the rest...)
 ```
 
 **Example 2:** `all fancy hello world` will give you:
@@ -213,28 +209,21 @@ UpperCase: HELLO WORLD
 
 LowerCase: hello world
 
-Cursive: 𝓱𝓮𝓵𝓵𝓸 𝔀𝓸𝓻𝓵𝓭
-
-BubbleText: ⓗⓔⓛⓛⓞ ⓦⓞⓡⓛⓓ
-
-DoubleStruck: 𝕙𝕖𝕝𝕝𝕠 𝕨𝕠𝕣𝕝𝕕
-
-Creepy: h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ w̸͉͂̈́̅̌̊o̵̧̜̖͈̲͔͂͋́͝r̶͍̎l̸͔̠̝̪̯͇͐̓͆d̸͉͛̈́̊̍͘
-
-Reversed: dlrow olleh
-
-Exponentiated: ʰᵉˡˡᵒ ʷᵒʳˡᵈ
-
-Flipped: plɹoʍ ollǝɥ
-
-TitleCase: Hello World
-
-Morse: .... . .-.. .-.. --- / .-- --- .-. .-.. -.. 
-
-MathItalic: ℎ𝑒𝑙𝑙𝑜 𝑤𝑜𝑟𝑙𝑑"
+(the rest...)
 ```
 
 There are no aliases for this utility.
+
+<br />
+
+## Get-Alias
+A utility that gives you the all the alias of a command.
+
+Example: `get-alias cursive` will give you just "cursive" because cursive has no aliases.
+
+Example 2: `get-alias fraction` returns "fraction, fc".
+
+Aliases: `aliases`, `getaliases`, `getalias`, `get-alias`, `get-aliases`
 
 <br />
 
@@ -386,6 +375,15 @@ There are no aliases for this utility.
 
 <br />
 
+## UrlEncode
+A utility that encodes text so that it can be used in a URL.
+
+Example: `urlencode I love C# and C++` returns "I+love+C%23+and+C%2b%2b".
+
+There are no aliases for this utility.
+
+<br />
+
 ## Binary
 A utility that converts text into binary and vice versa.
 
@@ -435,6 +433,17 @@ Example: `base64 hello world` will return "aGVsbG8gd29ybGQ=",
 Example 2: `base64 VGhpcyBpcyBqdXN0IGFuIGV4YW1wbGU=` will return "This is just an example.".
 
 There are no aliases for this command.
+
+<br />
+
+## IsBase64
+A utility that checks if a string is Base64.
+
+Example: `isbase64 hello world` sends a notification saying that the text is NOT Base64.
+
+Example 2: `isbase64 aGVsbG8gd29ybGQ=` sends a notification saying that the text IS Base64.
+
+There are no aliases for this utility.
 
 <br />
 
@@ -528,9 +537,15 @@ This utility uses the mouse and clicks at a set interval, for a set amount of ti
 
 If you want to stop the autoclicker, press Ctrl + F7.
 
-Syntax: `autoclick {interval in milliseconds} {mouse button: left or right} {count}`
+The syntax of the autoclicker is similar to a command-line (it uses a command-line parser).
 
-Example: `autoclick 2500 left 50` left clicks every 2.5 seconds 50 times.
+### Syntax:
+Values:
+- `mousebutton`: "left/right/middle" (Required)
+- `--interval` or `--i`: any integer in milliseconds (Not required, Default value: 0)
+- `--count` or ``-c`: any integer below the 32 bit integer limit (Not required, Default value: Infinite)
+
+Example: `autoclick left --interval 100 --count 10` will click the left mouse button every 100 milliseconds, 10 times.
 
 Note: If you do not want an interval, then leave that blank, and if you do not have a set count and want to click forever, then leave that blank as well. For example, if you want the fastest possible autoclicker clicking forever, you can type `autoclick left`.
 
@@ -552,6 +567,8 @@ Special words:
 "play": media play/pause,
 "pause": media play/pause,
 ```
+
+**Warning:** You cannot use special characters like `()` or `[]` in your text.
 
 There are no aliases for this utility.
 
@@ -612,6 +629,24 @@ w: 1
 (The " : 1" is for spaces)
 
 Aliases: `chardistr`, `chardistribution`, `characterdistr`
+
+<br />
+
+## Factors
+Gets the factors of a number, like the factors of 10 are 1, 2, and 5.
+
+Example: `factors 300` returns "1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 25, 30, 50, 60, 75, 100, 150".
+
+Aliases: `factorise`
+
+<br />
+
+## PrimeFactors
+Prime factorises a number, like the prime factorisation of 300 is 2 × 2 × 3 × 5 × 5.
+
+Example: `primefactors 500` returns "2 × 2 × 5 × 5 × 5".
+
+Aliases: `primefactorise`
 
 <br />
 
@@ -941,6 +976,19 @@ Exits utilities.
 This will not give any sort of notification when it exits, it will just leave.
 
 Example: `exit` will close utilities.
+
+There are no aliases for this utility.
+
+<br />
+
+## Help
+Opens up this wiki.
+
+Usage: `help` or `help <a command>`.
+
+Example: `help cursive` which opens the help section for cursive
+
+Example 2: `help` just to open the main page.
 
 There are no aliases for this utility.
 
