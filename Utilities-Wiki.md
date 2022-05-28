@@ -21,70 +21,79 @@ There is no Shift + F8 thing here, but I might add that later on.
 <br />
 
 ## Current Utilities:
-| Utility | Summary |
-|-|-|
-| [Google Search](#google-search) | Searches google. |
-| [Youtube Search](#youtube-search) | Searches youtube. |
-| [Google Images Search](#google-images-search) | Searches google images. 
-| [Translate](#translate) | Translates text via google translate. |
-| [All](#all) | Gives you every form of text that you can get in utilities-cs. |
-| [Get-Alias](#get-alias) | Gets all aliases of a commamnd. |
-| [Sarcasm](#sarcasm) | Randomly switches case, lIkE ThIs |
-| [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) |
-| [Shuffle](#shuffle) | Randomly shuffles the letters of a string. |
-| [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. |
-| [Emojify](#emojify) | Turns each letter into an emoji (For Discord) |
-| [Randchar](#randchar) | Generates a set number of random characters. |
-| [UrlEncode](#urlencode) | Encodes text to be used in URL. |
-| [Binary](#binary) | Turns text into binary characters and vice versa. |
-| [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. |
-| [ASCII](#ascii) | Turns text into its corresponding ASCII number. |
-| [Base64](#base64) | Encodes and decodes text into Base64. |
-| [IsBase64](#isbase64) | Checks if a string is Base64 encoded. |
-| [Base32](#base32) | Encodes and decodes text into Base32. |
-| [Base85](#base85) | Compresses and Decompresses text into Base85. |
-| [GZip](#gzip) | Compresses and Decompresses text into GZip. |
-| [SHA1](#shahashing) | Hashes text into SHA1. |
-| [SHA256](#shahashing) | Hashes text into SHA256. |
-| [SHA384](#shahashing) | Hashes text into SHA384. |
-| [SHA512](#shahashing) | Hashes text into SHA512. |
-| [Morse](#morse) | Turns text into morse code, and vice versa. |
-| [Autoclick](#autoclick) | An autoclicker. |
-| [Notification](#notification) | Allows you to send a Windows Toast Notification. |
-| [Reverse](#reverse) | Reverses text, like this ⇒ siht ekil |
-| [Length](#length) |  Returns the length of a string. |
-| [CharacterDistribution](#characterdistribution) | Returns the distribution of characters in a string. |
-| [Factors](#factors) | Gets the factors of a number like 10 = 1, 2, 5 |
-| [PrimeFactors](#primefactors) | Gets the prime factors of a number like 10 = 2, 5 |
-| [Bubble](#bubble) | Turns text into bubbletext ⇒ ⓛⓘⓚⓔ ⓣⓗⓘⓢ |
-| [DoubleStruck](#doublestruck) | Converts letters into doublestruck ⇒ 𝕙𝕖𝕝𝕝𝕠 |
-| [Cursive](#cursive) | Converts letters into cursive ⇒ 𝓱𝓮𝓵𝓵𝓸 |
-| [Creepy](#creepy) | Converts letters into "creepy" text ⇒ h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ |
-| [WingDings](#wingdings) | Converts letters into WingDings. "hello world" ⇒ "♒︎♏︎●︎●︎□︎ ⬥︎□︎❒︎●︎♎︎" |
-| [Piglatin](#piglatin) | Converts words into Piglatin. "hello" ⇒ "ellohay" |
-| [Flip](#flip) | Flips text. hello ⇒ ollǝɥ |
-| [Exponent](#exponent) | Turns numbers and letters into exponents. |
-| [MathItalic](#mathitalic) | Turns letters into math italic letters. xyz ⇒ 𝑥𝑦𝑧 |
-| [Remind](#remind) | A basic reminder. |
-| [Title](#title) | Turns Each First Letter Into Capital Letter. |
-| [Uppercase](#uppercase) | TURNS EVERY LETTER INTO UPPERCASE!!! |
-| [Lowercase](#lowercase) | turns every uppercase letter into lowercase... |
-| [Snakecase](#snakecase) | converts_text_into_snake_case |
-| [Camelcase](#camelcase) | convertsTextIntoCamelCase |
-| [Percentage](#percentage) | Finds `n` percentage of a number. |
-| [Average](#average) | Finds the average of n amount of numbers. |
-| [Divide](#divide) | Divides two numbers and returns quotient and remainder. |
-| [Cube Root](#cube-root) | Finds cube root of a number. |
-| [HCF](#hcf) | Finds HCF of numbers. |
-| [LCM](#lcm) | Finds LCM of numbers. |
-| [Fraction](#fraction) | Generates a fraction. 1/2 ⇒ ¹⁄₂ |
-| [Randnum](#randnum) | Generates a random number from two start and end points. |
-| [Factorial](#factorial)| Finds the factorial of a number. |
-| [CommaSeperator](#CommaSeperator) | Adds commas to every 3rd digit of a number. 120000 ⇒ 120,000 |
-| [Pi](#pi) | Returns a specific number of digits of pi. |
-| [Lorem](#lorem) | Returns a specfic number of Lorem Ipsum words. |
-| [Exit](#exit) | Exits utilities. |
-| [Help](#help) | Opens up this page, on a specific command if specified. |
+| Utility                                         | Summary                                                                    |
+| ----------------------------------------------- | -------------------------------------------------------------------------- |
+| [Google Search](#google-search)                 | Searches google.                                                           |
+| [Youtube Search](#youtube-search)               | Searches youtube.                                                          |
+| [Google Images Search](#google-images-search)   | Searches google images.                                                    |
+| [Translate](#translate)                         | Translates text via google translate.                                      |
+| [All](#all)                                     | Gives you every form of text that you can get in utilities-cs.             |
+| [Get-Alias](#get-alias)                         | Gets all aliases of a commamnd.                                            |
+| [Sarcasm](#sarcasm)                             | Randomly switches case, lIkE ThIs                                          |
+| [Spoilerspam](#spoilerspam)                     | Turns each induvidual letter into a spoiler. (For Discord)                 |
+| [Shuffle](#shuffle)                             | Randomly shuffles the letters of a string.                                 |
+| [Permutations](#permutations)                   | Gets every permutation of a string.                                        |
+| [Copypaste](#copypaste)                         | Copies annoying-to-get chaers to the clipboard.                            |
+| [Emojify](#emojify)                             | Turns each letter into an emoji (For Discord)                              |
+| [Randchar](#randchar)                           | Generates a set number of random characters.                               |
+| [UrlEncode](#urlencode)                         | Encodes text to be used in URL.                                            |
+| [Binary](#binary)                               | Turns text into binary characters and vice versa.                          |
+| [Hexadecimal](#hexadecimal)                     | Turns text into hexadecimal and vice versa.                                |
+| [ASCII](#ascii)                                 | Turns text into its corresponding ASCII number.                            |
+| [Base64](#base64)                               | Encodes and decodes text into Base64.                                      |
+| [IsBase64](#isbase64)                           | Checks if a string is Base64 encoded.                                      |
+| [Base32](#base32)                               | Encodes and decodes text into Base32.                                      |
+| [Base85](#base85)                               | Compresses and Decompresses text into Base85.                              |
+| [GZip](#gzip)                                   | Compresses and Decompresses text into GZip.                                |
+| [SHA1](#shahashing)                             | Hashes text into SHA1.                                                     |
+| [SHA256](#shahashing)                           | Hashes text into SHA256.                                                   |
+| [SHA384](#shahashing)                           | Hashes text into SHA384.                                                   |
+| [SHA512](#shahashing)                           | Hashes text into SHA512.                                                   |
+| [MD5](#md5)                                     | Hashes text into MD5.                                                      |
+| [Morse](#morse)                                 | Turns text into morse code, and vice versa.                                |
+| [Autoclick](#autoclick)                         | An autoclicker.                                                            |
+| [Notification](#notification)                   | Allows you to send a Windows Toast Notification.                           |
+| [Reverse](#reverse)                             | Reverses text, like this ⇒ siht ekil                                       |
+| [Length](#length)                               | Returns the length of a string.                                            |
+| [CharacterDistribution](#characterdistribution) | Returns the distribution of characters in a string.                        |
+| [CharacterCount](#charactercount)               | Counts the number of times a specific character shows up in a string.      |
+| [Factors](#factors)                             | Gets the factors of a number like 10 = 1, 2, 5                             |
+| [PrimeFactors](#primefactors)                   | Gets the prime factors of a number like 10 = 2, 5                          |
+| [Bubble](#bubble)                               | Turns text into bubbletext ⇒ ⓛⓘⓚⓔ ⓣⓗⓘⓢ                                     |
+| [DoubleStruck](#doublestruck)                   | Converts letters into doublestruck ⇒ 𝕙𝕖𝕝𝕝𝕠                                 |
+| [Cursive](#cursive)                             | Converts letters into cursive ⇒ 𝓱𝓮𝓵𝓵𝓸                                      |
+| [Creepy](#creepy)                               | Converts letters into "creepy" text ⇒ h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝                                |
+| [WingDings](#wingdings)                         | Converts letters into WingDings. "hello world" ⇒ "♒︎♏︎●︎●︎□︎ ⬥︎□︎❒︎●︎♎︎"             |
+| [Piglatin](#piglatin)                           | Converts words into Piglatin. "hello" ⇒ "ellohay"                          |
+| [Flip](#flip)                                   | Flips text. hello ⇒ ollǝɥ                                                  |
+| [Exponent](#exponent)                           | Turns numbers and letters into exponents.                                  |
+| [Raise](#raise)                                 | Raises a number to another number.                                         |
+| [MathItalic](#mathitalic)                       | Turns letters into math italic letters. xyz ⇒ 𝑥𝑦𝑧                          |
+| [Remind](#remind)                               | A basic reminder.                                                          |
+| [Escape](#escape)                               | Escapes the characters of a string.                                        |
+| [Replace](#replace)                             | Replaces a specific string with another string in a string.                |
+| [Title](#title)                                 | Turns Each First Letter Into Capital Letter.                               |
+| [Uppercase](#uppercase)                         | TURNS EVERY LETTER INTO UPPERCASE!!!                                       |
+| [Lowercase](#lowercase)                         | turns every uppercase letter into lowercase...                             |
+| [Snakecase](#snakecase)                         | converts_text_into_snake_case                                              |
+| [Camelcase](#camelcase)                         | convertsTextIntoCamelCase                                                  |
+| [PascalCase](#pascalcase)                       | ConvertsTextIntoPascalCase                                                 |
+| [Percentage](#percentage)                       | Finds `n` percentage of a number.                                          |
+| [Average](#average)                             | Finds the average of n amount of numbers.                                  |
+| [Divide](#divide)                               | Divides two numbers and returns quotient and remainder.                    |
+| [Root](#root)                                   | Finds the nth root of a number, or returns a fancy unicode root symbol.    |
+| [Cube Root](#cube-root)                         | Finds cube root of a number.                                               |
+| [HCF](#hcf)                                     | Finds HCF of numbers.                                                      |
+| [LCM](#lcm)                                     | Finds LCM of numbers.                                                      |
+| [Fraction](#fraction)                           | Does fraction magic, or generates a fraction. 1/2 ⇒ ¹⁄₂ OR 1/2 + 1/2 = 2/2 |
+| [Reciprocal](#reciprocal)                       | Finds the reciprocal of number.                                            |
+| [Randnum](#randnum)                             | Generates a random number from two start and end points.                   |
+| [Factorial](#factorial)                         | Finds the factorial of a number.                                           |
+| [CommaSeperator](#CommaSeperator)               | Adds commas to every 3rd digit of a number. 120000 ⇒ 120,000               |
+| [Pi](#pi)                                       | Returns a specific number of digits of pi.                                 |
+| [Lorem](#lorem)                                 | Returns a specfic number of Lorem Ipsum words.                             |
+| [Exit](#exit)                                   | Exits utilities.                                                           |
+| [Help](#help)                                   | Opens up this page, on a specific command if specified.                    |
 
 <br />
 
@@ -103,6 +112,8 @@ You can right click the utilities-cs in your system tray to open the settings.js
 ### All settings (these are case-sensitive):
 - `disableNotifications` Prevents utilities-cs from sending any toast notifications at all. Not recommended. Default Value: **false**.
 - `disableClipboardManipulation` Prevents utilities-cs from copying any text to the clipboard, this makes commands like `cursive` completely useless. **Not at all recommended**. Default Value: **false**.
+- `permutationsCalculationLimit` This denotes the maximum character count for the [Permutations](#permutations) command. Default Value: **6**.
+- `escapeBase85OutputText` This denotes whether or not to escape the Base85 output text, for example: BQ&);@<,p%H#IgJA8c1"B-;&"D? is returned outputted when this setting is false, but when it is true, BQ&\\*9+DGp?B5\\_L%B-;&\\"D? is returned with backslashes. Default Value: **true**.
 - `copyingHotkeyDelay` This denotes how long utilities-cs waits when you press the Ctrl + F8 hotkey. It goes like: {Wait for n milliseconds} then press Ctrl + A {Wait for n milliseconds} then press Ctrl + C, setting this to a low value can make the copying so fast that it copies nothing and just errors. Default Value: **25**.
 - `autoPaste` Makes utilities-cs automatically paste anything that it copies. If you run cursive then it will instantly paste the text that is converted to cursive. This works very well with `pressEscape`. Default value: **false**.
 - `pressEscape` This denotes if utilities-cs will press the escape key when Ctrl + F8 is ran. Utilities commands were mostly designed to run in [PowerToys](https://github.com/microsoft/powertoys), so when a command was run, it would automatically close the PowerToys Run search bar. Default Value: **true**.
@@ -266,6 +277,27 @@ A utility that randomly shuffles the letters of a string.
 Example: `shuffle hello world` CAN return "lwhrde ollo" (but is completely random).
 
 There are no aliases for this utility.
+
+<br />
+
+## Permutations
+A utility that gets every permutation of a string.
+
+Example: `permutations abc` will return
+```
+abc
+acb
+bac
+bca
+cba
+cab
+```
+
+There is a maximum character limit of 6 characters for this command, because very high character counts increase the number of permutations exponentially. (Number of permutations = Factorial of length of string)*
+
+However, this maximum character limit can be changed from 6 to any number you want using the `permutationsCalculationLimit` setting. You can check that out [here](#managing-utilities-settings).
+
+Aliases: `getpermutations`, `get-permutations`
 
 <br />
 
@@ -481,6 +513,10 @@ Example 1: `base85 to hello world` returns "BOu!rD]j7BEbo7".
 
 Example 2: `base85 from <+oue+DGm>C3=T>+CT.1AU%X#E,9)<` returns "This is just an example."
 
+Base85 will return strings that have escape characters by default, like \\" instead of ".
+
+You can change this using the `escapeBase85OutputText` setting. More on that [here](#managing-utilities-settings).
+
 There are no aliases for this utility.
 
 <br />
@@ -519,12 +555,21 @@ There are no aliases other than the main modes for this utility.
 
 <br />
 
+## MD5
+Hashes text into MD5.
+
+Example: `md5 hello world` returns "5EB63BBBE01EEED093CB22BB8F5ACDC3".
+
+There are no aliases for this utility.
+
+<br />
+
 ## Morse
 This utility converts text into morse code and morse code back to text.
 
 Example: `morse hello world` returns ".... . .-.. .-.. --- / .-- --- .-. .-.. -..".
 
-Running `morse .... . .-.. .-.. --- / .-- --- .-. .-.. -.. ` will give you "hello world" back. 
+Example 2: `morse .... . .-.. .-.. --- / .-- --- .-. .-.. -.. ` will give you "hello world" back.
 
 There are no aliases for this utility.
 
@@ -632,6 +677,17 @@ Aliases: `chardistr`, `chardistribution`, `characterdistr`
 
 <br />
 
+## CharacterCount
+A utility that counts how many times a specific character is in a string.
+
+Syntax: `charactercount <character> in <text>`
+
+Example: `charactercount a in how are you doing` returns "a: 1".
+
+Aliases: `charcount`
+
+<br />
+
 ## Factors
 Gets the factors of a number, like the factors of 10 are 1, 2, and 5.
 
@@ -728,6 +784,17 @@ Aliases: `ep`
 
 <br />
 
+## Raise
+A utility that raises a number to another.
+
+Syntax: `raise <base> to <exponent>`
+
+Example: `raise 12 to 48` returns 6319748715279270675921934218987893281199411530039296.
+
+There are no aliases for this utility.
+
+<br />
+
 ## MathItalic
 A utility that converts text into its math italic form.
 
@@ -752,6 +819,26 @@ Syntax: `remind {time} {text}`
 Example: `remind 15s hello world` gives me a notification in 15 seconds.
 
 Note: If you do not specify text, the utility will still work; instead telling you that the time is up.
+
+There are no aliases for this utility.
+
+<br />
+
+## Escape
+A utility that escapes characters in a string.
+
+Example: `escape "man I like \ characters so much >>>"` returns \\"man I like \\\\ characters so much \\>\\>\\>\\"
+
+There are no aliases for this utility.
+
+<br />
+
+## Replace
+A utility that replaces a string with another string in a string.
+
+Syntax: `replace "<old>" to "<new>" in "<text>"`
+
+Example: `replace "ab" to "cd" in "abcdef"` returns cdcdef.
 
 There are no aliases for this utility.
 
@@ -797,6 +884,15 @@ A utility that converts text to camelcase.
 Example: `camelcase hello world` returns "helloWorld".
 
 There are no aliases for this utility.
+
+<br />
+
+## PascalCase
+A utility that converts text to pascal case.
+
+Example: `pascalcase hello world` returns "HelloWorld".
+
+Aliases: `pascal`
 
 <br />
 
@@ -872,6 +968,37 @@ There are no aliases for this utility.
 
 <br />
 
+## Root
+A utility that finds the nth root of any number, or returns a fancy unicode symbol.
+
+Modes:
+- `get` which returns a fancy unicode root symbol.
+- `calc` which calculates a root.
+
+**Get:**
+
+Syntax: `root get <num>`.
+
+Example: `root get 2` returns √
+
+Example 2: `root get 15` returns ¹⁵√
+
+<br />
+
+**Calc:**
+
+Syntax: `root calc <n>st|nd|rd|th root of <num>`
+
+Example: `root calc 2nd root of 12` finds the square root of 12, or the 2nd root of 12, which is 3.4641016151377544
+
+Example 2: `root calc 3rd root of 729` finds the cube root of 729, which is 9.
+
+<br />
+
+There are no aliases for this utility.
+
+<br />
+
 ## Cube Root
 A utility which finds the cube root of a number, sends the answer as a notification and copies it to your clipboard.
 
@@ -904,18 +1031,106 @@ There are no aliases for this utility.
 <br />
 
 ## Fraction
-A more complex utility which generates a fraction from a regular divison problem.
+A more complex utility which can do several functions that involve fractions.
 
-Example: `fraction pog1/2` returns ᵖᵒᵍ¹⁄₂
+### Modes:
+- `get` returns a fraction form with fancy unicode, such as: 1/2 -> ¹⁄₂
+- `add`/`subtract`/`multiply`/`divide` can be used to add/subtract/multiply/divide two fractions.
+- `simplify` can be used to simplify a fraction to its lowest form.
+- `convert` can convert a fraction into various forms.
 
-This command does work with letters; however, some letters are not there in subscript form, so you will be greeted by an error if you use them. For example: doing `fraction 1/b` will give you an error, because the letter b is not available in subscript form.
+**Get:**
+
+Converts a fraction into fancy unicode.
+
+Example: `fraction get 12/24` returns ¹²⁄₂₄
+
+The / is required in between the fraction. If it is not there, then the function will not run.
+
+This mode does work with letters; however, some letters are not there in subscript form, so you will be greeted by an error if you use them. For example: doing `fraction 1/b` will give you an error, because the letter b is not available in subscript form.
 
 List of letters that are not available in subscript:
 ```
 b, c, d, f, g, w, y and z
 ```
+<br />
+
+**Add:**
+
+Adds two fractions together. You can add a fraction and a fraction, or a mixed fraction and a mixed fraction.
+
+Example: `fraction add 11/2342 and 112/4123` returns 43951/1379438. (Example with Fraction)
+
+Example 2: `fraction add 1098 11/2342 and 302984 112/4123` returns 304082 43951/1379438. (Example with Mixed Fraction)
+
+And yes, the `and` is required. If it is not there, then the function will not run.
+
+<br />
+
+**Subtract:**
+
+Subtracts two fractions. You can subtract a fraction and a fraction, or a mixed fraction and a mixed fraction.
+
+Example: `fraction subtract 123/1235 and 1987/128774` returns 13385257/159035890. (Example with Fraction)
+
+Example 2: `fraction subtract 95687 123/1235 and 23749 1987/128774` returns 71938 13385257/159035890. (Example with Mixed Fraction)
+
+<br />
+
+**Multiply:**
+
+Multiplies two fractions. You can multiply a fraction and a fraction, or a mixed fraction and a mixed fraction.
+
+Example: `fraction multiply 28374/19872 and 23874/19287` returns 818117/462888. (Example with Fraction)
+
+Example 2: `fraction multiply 12124 28374/19872 and 1297381 23874/19287` returns 15731314703 6528575/21292848. (Example with Mixed Fraction)
+
+<br />
+
+**Divide:**
+
+Divides two fractions. You can divide a fraction and a fraction, or a mixed fraction and a mixed fraction.
+
+Example: `fraction divide 48658/30632 and 76347/57440` returns 349364440/292332663. (Example with Fraction)
+
+Example 2: `fraction divide 12 123/2135 and 123 123/534621` returns 0 45874026/468049645. (Example with Mixed Fraction)
+
+**Simplify:**
+
+Simplifies a fraction to its simplest form.
+
+Example: `fraction simplify 5/10` returns 1/2.
+
+<br />
+
+**Convert:**
+
+Converts a fraction to various forms.
+
+Forms:
+- `decimal`
+- `percentage`/`percent`
+- `mixed` (if fraction is already a mixed fraction, this will not work)
+- `improper` (if fraction is already an improper fraction, this will not work)
+
+Example: `fraction convert 1/2 to decimal` returns 0.5.
+
+Example 2: `fraction convert 1/2 to percentage` returns 50%
+
+The `to` is required.
+
+<br />
 
 Aliases: `fc`
+
+<br />
+
+## Reciprocal
+A simple utility that finds the reciprocal of a number/
+
+Example: `reciprocal 2132` returns 0.00046904315196998124.
+
+There are no aliases for this utility.
 
 <br />
 
@@ -949,6 +1164,10 @@ There are no aliases for this utility.
 A utility that adds commas to a number. This follows the international system of numbers where commas are placed every 3 numbers.
 
 Example: `commaseperator 123456789` returns 123,456,789.
+
+This utility also supports numbers with decimals in it.
+
+For example, `commaseperator 123456789.123` returns 123,456,789.123
 
 Aliases: `cms`
 
