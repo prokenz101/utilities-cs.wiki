@@ -245,6 +245,8 @@ Example: `spacer hello world` returns "h e l l o   w o r l d".
 
 There are no aliases for this utility.
 
+<br />
+
 ## Sarcasm
 Utility which alternates your text from uppercase to lowercase.
 
