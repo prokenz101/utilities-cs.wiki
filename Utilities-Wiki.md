@@ -13,6 +13,28 @@ Here are just some quick notes for you to read before you start playing around a
 
 <br />
 
+## Some Common Problems
+utilities-cs was not written by an expert programmer, so it can certainly have some common issues that you may have to face.
+
+These are some of the common problems (and their solutions) that users often face.
+
+### 1. utilities-cs does not open at all.
+Check if you have downloaded the correct version. Only those with the dotnet runtime will be able to use the Framework Dependent version (utilities-cs-fd), whereas those who don't have it will have to use the self-contained version (utilities-cs-sc).
+
+You may have actually already opened utilities-cs without realizing it. If so, check your system tray if you see any U-CS logo.
+
+### 2. I cannot see any notifications.
+Open windows search and type "notification" until it shows "Notification & action settings", or something similar. Open that (it should open the Settings app) and find utilities-cs in the list of apps that show notifications. **Enable "Show notification banners" and "Show notification banners in notification centre".**
+
+These may vary based on your windows version, but use a bit of logic to figure it out.
+
+### 3. The Ctrl + F8 hotkey isn't working.
+**Try Ctrl + Fn + F8.**
+
+**An explanation:** On some laptops, function keys will have a specific action tied to them; like how F2 and F3 can decrease/increase brightness. Now, USUALLY, to trigger these special actions, we would need to press Fn + Function Key. So, to increase our brightness, we would need to press Fn + F3. The thing is, on some laptops, its inverted. So, we only press F3 to increase brightness. This means that for doing an actual Function command task, we need to use the Fn key. So for doing the Ctrl + F8 task of running utilities-cs, we need to press the Fn key before F8, which results in us doing Ctrl + Fn + F8.
+
+<br />
+
 ## Use:
 Type your command (In PowerToys) and then press Ctrl + F8 to trigger utilities-cs.
 
@@ -52,6 +74,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [MD5](#md5)                                     | Hashes text into MD5.                                                      |
 | [Morse](#morse)                                 | Turns text into morse code, and vice versa.                                |
 | [Autoclick](#autoclick)                         | An autoclicker.                                                            |
+| [Spam](#spam)                                   | A spammer bot.                                                             |
 | [Notification](#notification)                   | Allows you to send a Windows Toast Notification.                           |
 | [Reverse](#reverse)                             | Reverses text, like this ⇒ siht ekil                                       |
 | [Length](#length)                               | Returns the length of a string.                                            |
@@ -144,6 +167,18 @@ Forcing commands only works for FormattableCommands (commands that copy somethin
 Forcing commands only works for the specific runtime, so if you close utilities-cs and re-open it, it will forget what you forced.
 
 To Un-force a command, run `unforce` or `un-force` (alias).
+
+<br />
+
+## Handling Updates:
+utilities-cs will automatically check for updates when it is opened. If there is an update, it should prompt you to download it with a notification (with buttons).
+
+You can also manually check for notifications using `update check`.
+
+**This will not work if you are not connected to the internet.** (For obvious reasons)
+
+<br />
+<br />
 
 # How to use all of the utilities:
 
@@ -600,6 +635,44 @@ There are no aliases for this utility.
 
 <br />
 
+## Spam
+A utlility that spams a certain amount of text, a certain number of times, at a certain typing speed, waiting a certain number of seconds in between each spam, and also possibly pressing enter in between each spam.
+
+This utility is ENTIRELY dependent on notifications, if you can't see the notifications for some reason, please read [this](#2-i-cannot-see-any-notifications).
+
+### Spam Configuration Order
+1. **Text (string)**: The text that is going to be spammed.
+2. **Count (int)**: The number of times that the text is going to be spammed.
+3. **Interval (int)**: The delay in between each spam.
+4. **Typing Speed (int)**: The delay in between each keypress.
+5. **Press Enter (bool)**: Denotes whether the spambot will press enter in between each spam.
+
+The toast notifications will come sequentially collecting all of this information.
+
+After all the data for the spammer is collected, you can choose to Start the spambot, or Save the configuration.
+
+### Saving configurations
+First, the spammer will ask for a name for the spam configuration. This will be the name that defines the configuration, and is basically a key for you to run it later.
+
+Second, you can choose to either run the spammer, or just save it and use it for later.
+
+Saved spam configurations only last for the current instance of utilities-cs.
+
+**This means that if you close utilities-cs and re-open it, your spam configurations will be gone.**
+
+### Alternative Values for Certain Data
+For some values like `count`, `interval`, and `typingspeed`, instead of inputting an integer, there are some preset values.
+
+For `count`, you can replace it with `"infinite"` which results in the spambot spamming for eternity.
+
+For `interval`, you can also put `0` which results in a 0 interval period, i.e., there will be no delay in between Spams.
+
+For `typingspeed`, you can also put `0` which results in an extremely fast typing speed due to there being no delay in between each keypress.
+
+There are no aliases for this utility.
+
+<br />
+
 ## Send
 A utility that sends specific text to your keyboard at high speed.
 
@@ -1040,6 +1113,7 @@ A more complex utility which can do several functions that involve fractions.
 - `add`/`subtract`/`multiply`/`divide` can be used to add/subtract/multiply/divide two fractions.
 - `simplify` can be used to simplify a fraction to its lowest form.
 - `convert` can convert a fraction into various forms.
+- `check` can check if a fraction is of a certain type.
 
 **Get:**
 
@@ -1120,6 +1194,16 @@ Example: `fraction convert 1/2 to decimal` returns 0.5.
 Example 2: `fraction convert 1/2 to percentage` returns 50%
 
 The `to` is required.
+
+**Check:**
+
+Checks if a fraction is proper, or improper.
+
+Syntax: `fraction check if <fraction> is <proper>|<improper>`
+
+Example: `fraction check if 5/8 is improper` -> False.
+
+**This mode does not support mixed fractions.**
 
 <br />
 
@@ -1219,6 +1303,6 @@ There are no aliases for this utility.
 Feel free to contact me on discord.
 
 ```
-101#9729
+101#1234
 ```
 And also if there were any typos, please DM me on discord.
