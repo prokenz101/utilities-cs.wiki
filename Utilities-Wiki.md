@@ -36,9 +36,7 @@ These may vary based on your windows version, but use a bit of logic to figure i
 <br />
 
 ## Use:
-Type your command (In PowerToys) and then press Ctrl + F8 to trigger utilities-cs.
-
-There is no Shift + F8 thing here, but I might add that later on.
+Type your command in PowerToys Run, or Windows Search, or Notepad, or whatever you're using, and then press Ctrl + F8 to trigger utilities-cs.
 
 <br />
 
