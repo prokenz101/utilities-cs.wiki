@@ -1169,6 +1169,8 @@ Example: `fraction divide 48658/30632 and 76347/57440` returns 349364440/2923326
 
 Example 2: `fraction divide 12 123/2135 and 123 123/534621` returns 0 45874026/468049645. (Example with Mixed Fraction)
 
+<br />
+
 **Simplify:**
 
 Simplifies a fraction to its simplest form.
