@@ -669,6 +669,16 @@ For `typingspeed`, you can also put `0` which results in an extremely fast typin
 
 There are no aliases for this utility.
 
+### Using subcommand
+
+There are two subcommands for the spam command.
+
+They are: **list** and **clear**.
+
+`**list**`: Copies a list of all currently registered spam configurations to the clipboard.
+
+`**clear**`: Clears all registered spam configurations. (Basically the same as restarting the app.)
+
 <br />
 
 ## Send
