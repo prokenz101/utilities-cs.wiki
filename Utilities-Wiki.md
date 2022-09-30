@@ -523,7 +523,7 @@ This utility cannot detect if the text given is Base32 by itself. So it will hav
 - `to` Encodes ASCII text to Base32.
 - `from` Decodes Base32 into ASCII text.
 
-Syntax: `base32 <mode> <text/base32>
+Syntax: `base32 \<mode\> <text/base32>
 
 Example 1: `base32 to hello world` returns "NBSWY3DPEB3W64TMMQ"
 
@@ -542,7 +542,7 @@ This utility cannot detect if the text given is Base85 by itself; it will have t
 - `to` Compresses ASCII text to Base85.
 - `from` Decompresses Base85 into ASCII text.
 
-Syntax: `base85 <mode> <text/base85>
+Syntax: `base85 \<mode\> <text/base85>
 
 Example 1: `base85 to hello world` returns "BOu!rD]j7BEbo7".
 
