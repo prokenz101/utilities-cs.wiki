@@ -143,7 +143,7 @@ You can right click the utilities-cs in your system tray to open the settings.js
 ### Changing a setting:
 Syntax: `settings modify <setting> <value>`
 
-Example: `settings modify autoPaste true` or `settinsg modify pressEscape false`
+Example: `settings modify autoPaste true` or `settings modify pressEscape false`
 
 **Mutually Exclusive settings:** `autoPaste` and `disableClipboardManipulation` cannot be true at the same time, as there is nothing to automatically paste if the program cannot copy anything. You can try to make them both true, but utilities-cs should just prevent you from doing it and give you a notification should you try to.
 
