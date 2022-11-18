@@ -192,7 +192,7 @@ There are no aliases for this utility.
 ## Youtube Search
 A utility which searches youtube, similar to google search.
 
-Example: `youtube drinking amoung us potion at 3 am` searches [that](https://www.youtube.com/watch?v=dQw4w9WgXcQ) in youtube.
+Example: `youtube youtube rewind 2018` searches [that](https://www.youtube.com/watch?v=dQw4w9WgXcQ) in youtube.
 
 Aliases: `yt`
 
