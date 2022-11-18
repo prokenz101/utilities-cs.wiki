@@ -844,8 +844,6 @@ There are no aliases for this utility.
 <br />
 
 ## Flip
-~~Does a flip~~
-
 This utility flips letters. There's not much more to it than that.
 
 Example: `flip do a flip!` returns !dᴉlɟ ɐ op. (It also reverses the text.)
