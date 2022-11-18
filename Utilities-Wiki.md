@@ -950,6 +950,8 @@ Example: `lowercase HELLO WORLD` returns "hello world".
 
 Aliases: `lower`
 
+<br />
+
 ## Snakecase
 A utility that converts tesxt into snakecase.
 
