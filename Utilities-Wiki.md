@@ -980,7 +980,7 @@ Aliases: `pascal`
 <br />
 
 ## Format
-A utility that formats text inside curly braces to utilities.
+A utility that formats utilities commands inside curly braces to their respective outputs.
 
 This one is a bit difficult to explain so I'll just use an example.
 
@@ -988,7 +988,7 @@ Example: `format {cursive hello} {doublestruck world}`
 
 We can see in the example that two seperate commands are given in the same sentence, so utilities formats the sentence and turns it into "𝓱𝓮𝓵𝓵𝓸 𝕨𝕠𝕣𝕝𝕕".
 
-Format only reads commands that are inside curly braces, if you put something inside curly braces that IS NOT a utilities command, then the program will error.
+Format only reads commands that are inside curly braces, if you put something inside curly braces that IS NOT a utilities command, then the program will return a string with "errored" substrings.
 
 This is especially useful when typing out mathematical expressions with several exponents. Like
 ```bash
@@ -996,7 +996,7 @@ format x{ep 2} + y{ep 3} {cp divide} z{ep 4}
 ```
 will turn into: x² + y³ ÷ z⁴.
 
-This utility takes a bit longer to run that the others, due to it having to run several other functions and overall just do a lot of things, so you will have to be patient while running it.
+This utility **MIGHT** take a bit longer to run than the others, due to it having to run several other functions and overall just doing a lot of things, so you will have to be patient while running it.
 
 There are no aliases for this utility.
 
