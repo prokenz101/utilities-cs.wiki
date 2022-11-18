@@ -1285,6 +1285,8 @@ Example: `lorem 10` returns "Lorem ipsum dolor sit amet, consectetur adipiscing 
 
 Aliases: `loremipsum`.
 
+<br />
+
 ## Exit
 Exits utilities.
 
@@ -1313,6 +1315,6 @@ There are no aliases for this utility.
 Feel free to contact me on discord.
 
 ```
-101#1234
+prokenz101#1035
 ```
 And also if there were any typos, please DM me on discord.
