@@ -669,7 +669,7 @@ For `typingspeed`, you can also put `0` which results in an extremely fast typin
 
 There are no aliases for this utility.
 
-### Using subcommand
+### Using subcommands
 
 There are two subcommands for the spam command.
 
