@@ -53,7 +53,7 @@ Type your command in PowerToys Run, or Windows Search, or Notepad, or whatever y
 | [Spoilerspam](#spoilerspam)                     | Turns each induvidual letter into a spoiler. (For Discord)                 |
 | [Shuffle](#shuffle)                             | Randomly shuffles the letters of a string.                                 |
 | [Permutations](#permutations)                   | Gets every permutation of a string.                                        |
-| [Copypaste](#copypaste)                         | Copies annoying-to-get chaers to the clipboard.                            |
+| [Copypaste](#copypaste)                         | Copies annoying-to-get characters to the clipboard.                            |
 | [Emojify](#emojify)                             | Turns each letter into an emoji (For Discord)                              |
 | [Randchar](#randchar)                           | Generates a set number of random characters.                               |
 | [UrlEncode](#urlencode)                         | Encodes text to be used in URL.                                            |
