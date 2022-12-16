@@ -48,7 +48,7 @@ Type your command in PowerToys Run, or Windows Search, or Notepad, or whatever y
 | [Google Images Search](#google-images-search)   | Searches google images.                                                    |
 | [Translate](#translate)                         | Translates text via google translate.                                      |
 | [All](#all)                                     | Gives you every form of text that you can get in utilities-cs.             |
-| [Get-Alias](#get-alias)                         | Gets all aliases of a commamnd.                                            |
+| [Get-Alias](#get-alias)                         | Gets all aliases of a command.                                            |
 | [Sarcasm](#sarcasm)                             | Randomly switches case, lIkE ThIs                                          |
 | [Spoilerspam](#spoilerspam)                     | Turns each induvidual letter into a spoiler. (For Discord)                 |
 | [Shuffle](#shuffle)                             | Randomly shuffles the letters of a string.                                 |
