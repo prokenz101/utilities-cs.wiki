@@ -2,22 +2,9 @@
 
 This is a wiki for utilities-cs and contains every command and how to use them.
 
-After reading the wiki, if you are still confused then you can contact me on discord [here.](#Got-any-Doubts)
-
-## Notes:
-Here are just some quick notes for you to read before you start playing around and going ham with utilities.
-
-1. **Avoid** playing around with file paths and renaming files. Utilities will not work properly if file names are different.
-
-2. Bugs. If you find a bug, you are very much requested to post it on the [issues](https://github.com/prokenz101/utilities-cs/issues) page of the repository. I'll try and fix it as soon as possible, but no promises.
-
 <br />
 
 ## Some Common Problems
-utilities-cs was not written by an expert programmer, so it can certainly have some common issues that you may have to face.
-
-These are some of the common problems (and their solutions) that users often face.
-
 ### 1. utilities-cs does not open at all.
 Check if you have downloaded the correct version. Only those with the dotnet runtime will be able to use the Framework Dependent version (utilities-cs-fd), whereas those who don't have it will have to use the self-contained version (utilities-cs-sc).
 
@@ -30,8 +17,6 @@ These may vary based on your windows version, but use a bit of logic to figure i
 
 ### 3. The Ctrl + F8 hotkey isn't working.
 **Try Ctrl + Fn + F8.**
-
-**An explanation:** On some laptops, function keys will have a specific action tied to them; like how F2 and F3 can decrease/increase brightness. Now, USUALLY, to trigger these special actions, we would need to press Fn + Function Key. So, to increase our brightness, we would need to press Fn + F3. The thing is, on some laptops, its inverted. So, we only press F3 to increase brightness. This means that for doing an actual Function command task, we need to use the Fn key. So for doing the Ctrl + F8 task of running utilities-cs, we need to press the Fn key before F8, which results in us doing Ctrl + Fn + F8.
 
 <br />
 
@@ -1311,10 +1296,5 @@ There are no aliases for this utility.
 
 <br />
 
-## Got any Doubts?
-Feel free to contact me on discord.
-
-```
-prokenz101#1035
-```
-And also if there were any typos, please DM me on discord.
+## Issues
+Please feel free to raise an [issue](https://github.com/prokenz101/utilities-cs/issues) on this Github repository.
