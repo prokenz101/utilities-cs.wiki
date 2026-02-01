@@ -4,6 +4,13 @@ This is a wiki for utilities-cs and contains every command and how to use them.
 
 <br />
 
+## Use:
+Type your command in PowerToys Run, or Windows Search, or Notepad, or whatever you're using, and then press Ctrl + F8 to trigger utilities-cs.
+
+You may see a welcome notification every time you run the program. This can be disabled in the [settings](https://github.com/prokenz101/utilities-cs/wiki/Utilities-Wiki/_edit#managing-utilities-settings).
+
+<br />
+
 ## Some Common Problems
 ### 1. utilities-cs does not open at all.
 Check if you have downloaded the correct version. Only those with the dotnet runtime will be able to use the Framework Dependent version (utilities-cs-fd), whereas those who don't have it will have to use the self-contained version (utilities-cs-sc).
@@ -17,11 +24,6 @@ These may vary based on your windows version, but use a bit of logic to figure i
 
 ### 3. The Ctrl + F8 hotkey isn't working.
 **Try Ctrl + Fn + F8.**
-
-<br />
-
-## Use:
-Type your command in PowerToys Run, or Windows Search, or Notepad, or whatever you're using, and then press Ctrl + F8 to trigger utilities-cs.
 
 <br />
 
@@ -117,6 +119,8 @@ You can right click the utilities-cs in your system tray to open the settings.js
 
 ### All settings (these are case-sensitive):
 - `disableNotifications` Prevents utilities-cs from sending any toast notifications at all. Not recommended. Default Value: **false**.
+- `disableStartupNotification` Disables the welcome notification on the app's startup. Default value: **false**.
+- `disableUpdateReminder` Disables the update reminder when a new version is available on GitHub. Default value: **false**.
 - `disableClipboardManipulation` Prevents utilities-cs from copying any text to the clipboard, this makes commands like `cursive` completely useless. **Not at all recommended**. Default Value: **false**.
 - `permutationsCalculationLimit` This denotes the maximum character count for the [Permutations](#permutations) command. Default Value: **6**.
 - `escapeBase85OutputText` This denotes whether or not to escape the Base85 output text, for example: BQ&);@<,p%H#IgJA8c1"B-;&"D? is returned outputted when this setting is false, but when it is true, BQ&\\*9+DGp?B5\\_L%B-;&\\"D? is returned with backslashes. Default Value: **true**.
@@ -596,13 +600,11 @@ There are no aliases for this utility.
 <br />
 
 ## Autoclick
-An interesting utility.
-
-This utility uses the mouse and clicks at a set interval, for a set amount of times.
+This utility sends mouse clicks at a set interval, for a set amount of times.
 
 If you want to stop the autoclicker, press Ctrl + F7.
 
-The syntax of the autoclicker is similar to a command-line (it uses a command-line parser).
+The syntax of the autoclicker is similar to that of a command-line.
 
 ### Syntax:
 Values:
