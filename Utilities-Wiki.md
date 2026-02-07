@@ -115,7 +115,7 @@ There are many modes of the settings command, they are:
 - `open` Opens the settings.json file where all the settings are stored.
 - `refresh` Refreshes the program's settings when you make changes to the settings.json file. (You can also just re-open utilities-cs for the same effect.)
 
-You can right click the utilities-cs in your system tray to open the settings.json file
+You can right click the utilities-cs in your system tray to open the settings.json file.
 
 ### All settings (these are case-sensitive):
 - `disableNotifications` Prevents utilities-cs from sending any toast notifications at all. Not recommended. Default Value: **false**.
