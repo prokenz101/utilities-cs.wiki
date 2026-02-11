@@ -7,7 +7,7 @@ This is a wiki for utilities-cs and contains every command and how to use them.
 ## Use:
 Type your command in PowerToys Run, or Windows Search, or Notepad, or whatever you're using, and then press Ctrl + F8 to trigger utilities-cs.
 
-You may see a welcome notification every time you run the program. This can be disabled in the [settings](https://github.com/prokenz101/utilities-cs/wiki/Utilities-Wiki/_edit#managing-utilities-settings).
+You may see a welcome notification every time you run the program. This can be disabled in the [settings](https://github.com/prokenz101/utilities-cs/wiki/Utilities-Wiki/#managing-utilities-settings).
 
 <br />
 
