@@ -37,7 +37,7 @@ These may vary based on your windows version, but use a bit of logic to figure i
 | [All](#all)                                     | Gives you every form of text that you can get in utilities-cs.             |
 | [Get-Alias](#get-alias)                         | Gets all aliases of a command.                                            |
 | [Sarcasm](#sarcasm)                             | Randomly switches case, lIkE ThIs                                          |
-| [Spoilerspam](#spoilerspam)                     | Turns each induvidual letter into a spoiler. (For Discord)                 |
+| [Spoilerspam](#spoilerspam)                     | Turns each individual letter into a spoiler. (For Discord)                 |
 | [Shuffle](#shuffle)                             | Randomly shuffles the letters of a string.                                 |
 | [Permutations](#permutations)                   | Gets every permutation of a string.                                        |
 | [Copypaste](#copypaste)                         | Copies annoying-to-get characters to the clipboard.                            |
@@ -289,7 +289,7 @@ Or this image:
 
 <img src="https://github.com/prokenz101/utilities-cs/blob/main/media/spoilerspamexample.png"/>
 
-In this image, we can see that each induvidual letter is its own spoiler.
+In this image, we can see that each individual letter is its own spoiler.
 
 There are no aliases for this utility.
 
